@@ -1,0 +1,4 @@
+# Ảnh gốc và bản sao lưu chỉ giữ trên máy; web dùng images/web
+/images/*
+!/images/web/
+/backup/
